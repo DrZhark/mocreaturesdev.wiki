@@ -1,1 +1,1 @@
-Do not use. Mod is dead on CurseForge as well, but is dead.
+Do not use. Mod is on CurseForge as well, but is dead.
